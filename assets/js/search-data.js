@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-teaching",
           title: "teaching",
-          description: "Materials for courses.",
+          description: "University courses, guest lectures and teaching materials.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/teaching/";
