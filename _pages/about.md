@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'> gloria.pietropolli@cwi.nl </a>
+cv_updated: 2026-12-29
 
 profile:
   align: right
@@ -15,7 +15,7 @@ profile:
     # <p>Your City, State 12345</p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+social: true
 
 announcements:
   enabled: true # includes a list of news items
@@ -24,7 +24,10 @@ announcements:
 ---
 
 I am a computer science postdoctoral fellow in the [Evolutionary Intelligence Group](https://www.cwi.nl/en/research/evolutionary-intelligence/), [Centrum Wiskunde & Informatica (CWI)](https://www.cwi.nl/en/).
-My research focuses on the development of explainable decision models for clinical risk prediction, carried out within the [FH-EARLY](https://fh-early.eu/) project in collaboration with clinicians at [Leiden University Medical Center (LUMC)](https://www.lumc.nl/).
+My research interests include evolutionary optimization and machine learning. In particular, I am interested in learning interpretable symbolic models from data.
 
-I enjoy working across disciplines and collaborating with researchers from diverse fields, as you can see from my CV, which you can download from the link below.
+I am currently working on explainable models for clinical risk prediction within the [FH-EARLY](https://fh-early.eu/) project, in collaboration with clinicians at [Leiden University Medical Center (LUMC)](https://www.lumc.nl/).
+During my PhD at the University of Trieste, I used machine learning to reconstruct missing observations of biogeochemical variables in the ocean.
+
+I enjoy working across disciplines and collaborating with researchers from diverse fields.
 If you are interested in working together, feel free to reach out.

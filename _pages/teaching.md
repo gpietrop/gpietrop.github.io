@@ -2,7 +2,7 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: University courses, guest lectures and teaching materials.
+description: University courses, guest lectures, teaching materials and student supervision.
 nav: true
 nav_order: 6
 ---
@@ -140,6 +140,80 @@ nav_order: 6
       </div>
       <dl>
         <dt>2018/19</dt><dd>50 hours</dd>
+      </dl>
+    </li>
+  </ul>
+
+  <h2 id="supervision">Student supervision</h2>
+  <ul>
+    <li>
+      <div>
+        <h3>Teresa Tonelli</h3>
+        Machine learning in marine science, combining models and observations for prediction, interpolation and extrapolation<br>
+        University of Trieste and OGS. Co-supervised with Luca Manzoni and Gianpiero Cossarini.
+      </div>
+      <dl>
+        <dt>PhD</dt><dd>Since Nov 2023</dd>
+      </dl>
+    </li>
+    <li>
+      <div>
+        <h3>Jacobo Fabbrini</h3>
+        Explainable machine learning for guidance and control<br>
+        MSc in Aerospace Engineering at ISAE-SUPAERO. Co-supervised with Giorgia Nadizar and Francesco Marchetti.
+      </div>
+      <dl>
+        <dt>MSc</dt><dd>Sep 2026</dd>
+      </dl>
+    </li>
+    <li>
+      <div>
+        <h3>Marco Carollo</h3>
+        Interpolation of Mediterranean biogeochemical variables using evolutionary techniques<br>
+        MSc in Data Science and Scientific Computing at the University of Trieste. Co-supervised with Luca Manzoni.
+      </div>
+      <dl>
+        <dt>MSc</dt><dd>Mar 2025</dd>
+      </dl>
+    </li>
+    <li>
+      <div>
+        <h3>Filippo Olivo</h3>
+        Design and optimization of a tiny deep learning model for atrial fibrillation detection<br>
+        MSc in Data Science and Scientific Computing at the University of Trieste. Co-supervised with Luca Bortolussi and Giovanni Baj.
+      </div>
+      <dl>
+        <dt>MSc</dt><dd>Mar 2024</dd>
+      </dl>
+    </li>
+    <li>
+      <div>
+        <h3>Ines Ferreria</h3>
+        Dynamic modeling of 3D marine fields using convolutional transformers<br>
+        MSc in Information Management at NOVA University. Co-supervised with Luca Manzoni and Mauro Castelli.
+      </div>
+      <dl>
+        <dt>MSc</dt><dd>Jan 2024</dd>
+      </dl>
+    </li>
+    <li>
+      <div>
+        <h3>Teresa Tonelli</h3>
+        Genetic programming to reconstruct alkalinity distribution in the Mediterranean Sea<br>
+        MSc in Mathematics. Co-supervised with Luca Manzoni and Gianpiero Cossarini.
+      </div>
+      <dl>
+        <dt>MSc</dt><dd>Sep 2023</dd>
+      </dl>
+    </li>
+    <li>
+      <div>
+        <h3>Jury Paglierani</h3>
+        Approcci alla simulazione di sistemi fisici mediante l’utilizzo di reti neurali<br>
+        BSc in Physics at the University of Trieste. Co-supervised with Luca Manzoni.
+      </div>
+      <dl>
+        <dt>BSc</dt><dd>Dec 2021</dd>
       </dl>
     </li>
   </ul>

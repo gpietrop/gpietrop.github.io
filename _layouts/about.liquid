@@ -2,7 +2,7 @@
 layout: default
 ---
 <div class="post">
-  <header class="post-header">
+  <header class="post-header about-header">
     <h1 class="post-title">
       {% if site.title == 'blank' %}
         <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
@@ -11,7 +11,23 @@ layout: default
         {{ site.title }}
       {% endif %}
     </h1>
-    <p class="desc">{{ page.subtitle }}</p>
+    {% if page.social %}
+      {% assign links = site.data.socials %}
+      <div class="profile-links">
+        <div class="cv-link">
+          <a href="{{ links.cv_pdf | relative_url }}" target="_blank" rel="noopener">
+            <i class="fa-regular fa-file-pdf" aria-hidden="true"></i> Curriculum vitae (PDF)
+          </a>
+          <span>Last updated <time datetime="{{ page.cv_updated }}">{{ page.cv_updated | date: "%-d %B %Y" }}</time></span>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:{{ links.email | encode_email }}"><i class="fa-regular fa-envelope" aria-hidden="true"></i> {{ links.email }}</a>
+          <a href="https://scholar.google.com/citations?user={{ links.scholar_userid }}"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar</a>
+          <a href="https://github.com/{{ links.github_username }}"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+          <a href="https://www.linkedin.com/in/{{ links.linkedin_username }}/"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
+        </div>
+      </div>
+    {% endif %}
   </header>
 
   <article>
@@ -62,15 +78,6 @@ layout: default
         <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
       </h2>
       {% include selected_papers.liquid %}
-    {% endif %}
-
-    <!-- Social -->
-    {% if page.social %}
-      <div class="social">
-        <div class="contact-icons">{% include social.liquid %}</div>
-
-        <div class="contact-note">{{ site.contact_note }}</div>
-      </div>
     {% endif %}
 
     {% if site.newsletter and site.newsletter.enabled and site.footer_fixed %}
