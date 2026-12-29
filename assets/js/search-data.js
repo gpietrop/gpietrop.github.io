@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-teaching",
           title: "teaching",
-          description: "University courses, guest lectures and teaching materials.",
+          description: "University courses, guest lectures, teaching materials and student supervision.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/teaching/";
@@ -79,8 +79,17 @@ ninja.data = [{
           section: "News",},{id: "news-i-was-invited-to-the-workshop-learned-methods-for-operations-research-at-cwi-in-amsterdam",
           title: 'I was invited to the workshop Learned Methods for Operations Research at CWI...',
           description: "",
-          section: "News",},{id: "news-i-started-my-postoctoral-research-position-at-centrum-wiskunde-amp-amp-informatica-cwi",
-          title: 'I started my postoctoral research position at Centrum Wiskunde &amp;amp;amp; Informatica (CWI).',
+          section: "News",},{id: "news-i-started-my-postdoctoral-research-position-at-centrum-wiskunde-amp-amp-informatica-cwi",
+          title: 'I started my postdoctoral research position at Centrum Wiskunde &amp;amp;amp; Informatica (CWI).',
+          description: "",
+          section: "News",},{id: "news-i-was-invited-to-the-wrap-up-meeting-of-democratizing-real-world-problem-tailored-optimization-at-cwi-in-amsterdam",
+          title: 'I was invited to the wrap-up meeting of Democratizing real-world problem tailored optimization...',
+          description: "",
+          section: "News",},{id: "news-i-co-organized-the-women-gecco-workshop-with-eva-tuba-in-san-josé-costa-rica",
+          title: 'I co-organized the Women+ @ GECCO workshop with Eva Tuba in San José,...',
+          description: "",
+          section: "News",},{id: "news-i-was-invited-to-the-permedfh-symposium-on-personalised-medicine-in-familial-hypercholesterolaemia-in-sintra-portugal",
+          title: 'I was invited to the PerMedFH Symposium on personalised medicine in familial hypercholesterolaemia...',
           description: "",
           section: "News",},{
         id: 'social-cv',
@@ -108,7 +117,7 @@ ninja.data = [{
         title: 'LinkedIn',
         section: 'Socials',
         handler: () => {
-          window.open("https://www.linkedin.com/in/Gloria Pietropolli", "_blank");
+          window.open("https://www.linkedin.com/in/gloria-pietropolli-2b99701b8", "_blank");
         },
       },{
         id: 'social-scholar',
