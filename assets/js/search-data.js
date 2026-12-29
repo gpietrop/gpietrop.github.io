@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-publications",
           title: "publications",
-          description: "Here you can find a list of my publications along with the corresponding PDFs. Feel free to reach out if any publication is missing from the list.",
+          description: "Peer-reviewed journal articles, conference papers and workshop papers.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
