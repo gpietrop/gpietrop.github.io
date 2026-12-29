@@ -715,137 +715,53 @@ footer.sticky-bottom {
 // Publications
 
 .publications {
-  margin-top: 2rem;
-  max-width: 980px;
-  margin-left: auto;
-  margin-right: auto;
-
-  h1 {
-    color: var(--global-theme-color);
-    font-size: 2rem;
-    text-align: left;
-    margin-top: 0.5em;
-    margin-bottom: 0.5em;
-    letter-spacing: -0.02em;
-  }
-
-  h2 {
-    margin-bottom: 1rem;
-
-    span {
-      font-size: 1.5rem;
-    }
-  }
-
   h2.bibliography {
-    color: color-mix(in srgb, var(--global-text-color) 88%, var(--global-theme-color) 12%);
-    border-top: 0;
-    padding-top: 0;
-    margin-top: 2.4rem;
-    margin-bottom: 0.8rem;
-    text-align: left;
-    font-size: 1.55rem;
-    font-weight: 700;
-    letter-spacing: -0.03em;
-    position: sticky;
-    top: 5.4rem;
-    z-index: 4;
-
-    span {
-      display: inline-flex;
-      align-items: center;
-      min-width: 4.5rem;
-      padding: 0.32rem 0.72rem;
-      border-radius: 999px;
-      background: color-mix(in srgb, var(--global-card-bg-color) 90%, var(--global-theme-color) 10%);
-      border: 1px solid color-mix(in srgb, var(--global-divider-color) 60%, var(--global-theme-color) 40%);
-      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.05);
-    }
+    margin: 1.5rem 0 0;
+    padding-bottom: 0.35rem;
+    border-bottom: 1px solid var(--global-divider-color);
+    font-size: 1.3rem;
+    font-weight: 600;
   }
 
   ol.bibliography {
     list-style: none;
     padding: 0;
-    margin-top: 0;
+    margin: 0;
 
     li {
-      margin-bottom: 0.75rem;
-      padding: 0.9rem 1rem 0.95rem;
-      border: 1px solid color-mix(in srgb, var(--global-divider-color) 88%, var(--global-theme-color) 12%);
-      border-radius: 1.15rem;
-      background: linear-gradient(
-        180deg,
-        color-mix(in srgb, var(--global-card-bg-color) 96%, var(--global-theme-color) 4%) 0%,
-        var(--global-card-bg-color) 100%
-      );
-      box-shadow: 0 14px 36px rgba(15, 23, 42, 0.035);
-      transition:
-        transform 0.16s ease,
-        box-shadow 0.16s ease,
-        border-color 0.16s ease;
+      padding: 0.75rem 0;
 
-      &:hover {
-        transform: translateY(-2px);
-        box-shadow: 0 18px 40px rgba(15, 23, 42, 0.06);
-        border-color: color-mix(in srgb, var(--global-divider-color) 55%, var(--global-theme-color) 45%);
+      & + li {
+        border-top: 1px solid var(--global-divider-color);
       }
 
       .publication-entry {
-        align-items: flex-start;
-        row-gap: 0.55rem;
-        column-gap: 0.85rem;
+        display: flex;
+        gap: 1rem;
       }
 
       .abbr {
-        margin-bottom: 0.35rem;
-        padding-top: 0.1rem;
-        min-width: 4.7rem;
+        flex: 0 0 4.25rem;
+        padding-top: 0.12rem;
+        color: var(--global-theme-color);
+        font-size: 0.85rem;
+        font-weight: 600;
+      }
 
-        .publication-venue {
-          --publication-venue-color: var(--global-theme-color);
-          display: inline-flex;
-          justify-content: center;
-          width: 100%;
-          min-width: 0;
-          background-color: color-mix(in srgb, var(--publication-venue-color) 8%, var(--global-card-bg-color) 92%);
-          border: 1px solid color-mix(in srgb, var(--publication-venue-color) 28%, var(--global-card-bg-color) 72%);
-          margin-bottom: 0.35rem;
-          padding: 0.3rem 0.62rem;
-          color: color-mix(in srgb, var(--publication-venue-color) 68%, var(--global-text-color) 32%) !important;
-          font-size: 0.64rem;
-          font-weight: 700;
-          letter-spacing: 0.08em;
-          text-transform: uppercase;
-
-          a {
-            color: inherit;
-
-            &:hover {
-              text-decoration: none;
-            }
-          }
-        }
-
-        .award {
-          color: var(--global-theme-color) !important;
-          border: 1px solid var(--global-theme-color);
-        }
+      .publication-details {
+        min-width: 0;
+        line-height: 1.4;
+        font-size: 0.9rem;
       }
 
       .title {
         font-size: 1rem;
-        line-height: 1.36;
-        font-weight: 650;
-        color: var(--global-text-color);
-        margin-bottom: 0.28rem;
-        letter-spacing: -0.01em;
+        font-weight: 600;
+        margin-bottom: 0.1rem;
       }
 
       .author {
-        margin-bottom: 0.28rem;
-        color: color-mix(in srgb, var(--global-text-color-light) 92%, var(--global-text-color) 8%);
-        line-height: 1.5;
-        font-size: 0.86rem;
+        color: var(--global-text-color-light);
 
         a {
           color: inherit;
@@ -864,64 +780,24 @@ footer.sticky-bottom {
         }
       }
 
-      .periodical {
-        color: color-mix(in srgb, var(--global-text-color) 82%, var(--global-theme-color) 18%);
-        line-height: 1.42;
-        font-size: 0.86rem;
-      }
-
-      .publication-note {
-        color: color-mix(in srgb, var(--global-text-color-light) 94%, var(--global-text-color) 6%);
-        font-size: 0.84rem;
-        margin-top: 0.18rem;
-      }
-
       .links {
         display: flex;
         flex-wrap: wrap;
-        gap: 0.42rem;
-        margin-top: 0.72rem;
+        gap: 0.85rem;
+        margin-top: 0.15rem;
 
         a.btn {
-          color: color-mix(in srgb, var(--global-text-color-light) 92%, var(--global-text-color) 8%);
-          border: 1px solid color-mix(in srgb, var(--global-divider-color) 75%, var(--global-theme-color) 25%);
-          border-radius: 999px;
-          background: color-mix(in srgb, var(--global-card-bg-color) 97%, var(--global-theme-color) 3%);
-          padding-left: 0.68rem;
-          padding-right: 0.68rem;
-          padding-top: 0.24rem;
-          padding-bottom: 0.24rem;
-          margin-left: 0;
-          font-size: 0.72rem;
-          letter-spacing: 0.02em;
-          transition:
-            color 0.15s ease,
-            border-color 0.15s ease,
-            background-color 0.15s ease,
-            transform 0.15s ease;
+          margin: 0;
+          padding: 0.1rem 0;
+          color: var(--global-theme-color);
+          font-size: 0.82rem;
+          font-weight: 500;
+          text-transform: none;
 
-          &:hover {
-            color: var(--global-theme-color);
-            border-color: var(--global-theme-color);
-            background-color: color-mix(in srgb, var(--global-theme-color) 10%, var(--global-card-bg-color) 90%);
-            transform: translateY(-1px);
+          &:hover,
+          &:focus {
+            text-decoration: underline;
           }
-        }
-
-        a.primary-link.btn {
-          color: color-mix(in srgb, var(--global-text-color) 18%, white 82%);
-          border-color: color-mix(in srgb, var(--global-theme-color) 65%, var(--global-card-bg-color) 35%);
-          background: color-mix(in srgb, var(--global-theme-color) 84%, white 16%);
-
-          &:hover {
-            color: var(--global-hover-text-color);
-            background: color-mix(in srgb, var(--global-hover-color) 88%, white 12%);
-            border-color: color-mix(in srgb, var(--global-hover-color) 70%, var(--global-card-bg-color) 30%);
-          }
-        }
-
-        a.award.btn {
-          border-color: var(--global-highlight-color);
         }
       }
 
@@ -996,22 +872,16 @@ footer.sticky-bottom {
 }
 
 .bibsearch-form-input {
-  color: color-mix(in srgb, var(--global-newsletter-text-color) 92%, var(--global-text-color) 8%);
-  background: color-mix(in srgb, var(--global-newsletter-bg-color) 98%, var(--global-theme-color) 2%);
-  border: 1px solid color-mix(in srgb, var(--global-divider-color) 70%, var(--global-theme-color) 30%);
+  width: 100%;
   max-width: 420px;
-  border-radius: 999px;
-  padding: 0.8rem 1rem;
-  box-shadow: rgba(15, 23, 42, 0.04) 0px 6px 16px;
-  transition:
-    border-color 0.15s ease,
-    box-shadow 0.15s ease,
-    background-color 0.15s ease;
+  padding: 0.45rem 0.65rem;
+  color: var(--global-text-color);
+  background: var(--global-bg-color);
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.25rem;
 
   &:focus {
-    border-color: color-mix(in srgb, var(--global-theme-color) 55%, var(--global-card-bg-color) 45%) !important;
-    box-shadow: 0 0 0 4px color-mix(in srgb, var(--global-theme-color) 10%, transparent);
-    background: var(--global-newsletter-bg-color);
+    outline: 1px solid var(--global-theme-color);
   }
 }
 
@@ -1098,29 +968,9 @@ html.transition *:after {
   }
 }
 
-@media (max-width: 768px) {
-  .publications {
-    h1 {
-      font-size: 1.65rem;
-    }
-
-    h2.bibliography {
-      top: 4.8rem;
-      font-size: 1.35rem;
-      margin-top: 1.8rem;
-    }
-
-    ol.bibliography li {
-      padding: 0.85rem;
-
-      .abbr {
-        min-width: 0;
-
-        .publication-venue {
-          width: auto;
-        }
-      }
-    }
+@media (max-width: 575px) {
+  .publications ol.bibliography li .publication-entry {
+    display: block;
   }
 }
 
@@ -1423,8 +1273,7 @@ ninja-keys::part(ninja-input-wrapper) {
   width: 100%;
 }
 
-.newsletter-form-input,
-.bibsearch-form-input {
+.newsletter-form-input {
   color: var(--global-newsletter-text-color);
   background: var(--global-newsletter-bg-color);
   border: 1px solid var(--global-newsletter-text-color);
